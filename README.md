@@ -53,5 +53,6 @@ This project demonstrates how to predict Google stock prices using Recurrent Neu
 
 ## 📊 Results
 
-The notebook produces a visualization comparing the actual stock prices for January 2017 against the predictions from both the RNN and LSTM models. Typically, the LSTM serves as a better predictor for time-series trends due to its ability to retain long-term memory. 
+The notebook produces a visualization comparing the actual stock prices for January 2017 against the predictions from both the RNN and LSTM models. Typically, the LSTM serves as a better predictor for time-series trends due to its ability to retain long-term memory.
+
 
